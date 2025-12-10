@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owl Carousel with Logo Background</title>
+
+  <!-- Include Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.carousel.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.theme.default.min.css">
+
+  <!-- Custom CSS -->
+  <style>
+    /* Change the background color of the entire carousel */
+    .owl-carousel {
+      background-color: #f0f0f0; /* Your desired background color */
+      padding: 20px; /* Optional: add padding to create space around the items */
+      border-radius: 10px; /* Optional: rounded corners */
+    }
+
+    /* Style the individual items if needed */
+    .owl-carousel .item {
+      background-color: #ffffff; /* Your desired background color for items */
+      padding: 10px; /* Optional: add padding inside each item */
+      border: 1px solid #ddd; /* Optional: border for the items */
+      border-radius: 5px; /* Optional: rounded corners for items */
+    }
+
+    /* Style the images to fit nicely */
+    .owl-carousel .item img {
+      width: 150px; /* Set a width for your logos */
+      height: auto; /* Maintain aspect ratio */
+      display: block;
+      margin: 0 auto; /* Center the images */
+    }
+  </style>
+</head>
+<body>
+  <!-- Owl Carousel Structure -->
+  <div class="owl-carousel">
+    <div class="item"><img src="images/bangles.png" alt="Logo 1"></div>
+    <div class="item"><img src="images/ring.png" alt="Logo 2"></div>
+    <div class="item"><img src="images/neckless.png" alt="Logo 3"></div>
+    <!-- Add more items as needed -->
+  </div>
+
+  <!-- Include jQuery and Owl Carousel JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.carousel.min.js"></script>
+
+  <!-- Initialize Owl Carousel -->
+  <script>
+    $(document).ready(function(){
+      $(".owl-carousel").owlCarousel({
+        loop: true, // Enable looping
+        margin: 10, // Space between items
+        nav: true, // Show navigation arrows
+        responsive: {
+          0: {
+            items: 1 // Number of items on small screens
+          },
+          600: {
+            items: 3 // Number of items on medium screens
+          },
+          1000: {
+            items: 5 // Number of items on large screens
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>

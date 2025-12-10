@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- App favicon -->
+    <link rel="shortcut icon" href="https://goldeneagletrust.beckapps.co/public/assets/img/favicon.png">
+
+    <title>new blog
+</title>
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+<link href="https://goldeneagletrust.beckapps.co/public/assets/css/owl.carousel.min.css" rel="stylesheet">
+<link href="https://goldeneagletrust.beckapps.co/public/assets/css/owl.theme.default.min.css" rel="stylesheet">
+<link href="https://goldeneagletrust.beckapps.co/public/assets/css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+    <script src="https://js.stripe.com/v3/"></script>
+    <style>
+        .StripeElement {
+            box-sizing: border-box;
+            height: 40px;
+            padding: 10px 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: white;
+            box-shadow: 0 1px 3px 0 #e6ebf1;
+            transition: box-shadow 150ms ease;
+        }
+    </style>
+    </head>
+<body>
+ <header
+    class="main-header shadow-sm">
+    <div class="container">
+        <div class="logo">
+            <a class="navbar-brand header-logo" href="https://goldeneagletrust.beckapps.co"><img src="https://goldeneagletrust.beckapps.co/public/assets/img/logo.png" alt="logo"></a>
+        </div>
+        <div class="full-header">
+            <div id="top-bar">
+                <div class="row h-100">
+                    <div class="col-md-12 h-100">
+                        <div
+                            class="d-block d-md-flex h-100 align-items-center justify-content-between justify-content-md-end">
+                            <a href="tel:+971-56-556-555" class="topbar-text text-decoration-none me-3"><p class="mb-0">
+                                    <i class="bi bi-telephone me-2 ms-2"></i>+971 56 556 555</p></a>
+                            <a href="mailto:info@get.ae" class="topbar-text text-decoration-none me-3"><p class="mb-0">
+                                    <i class="bi bi-envelope me-2 ms-2"></i>info@get.ae</p></a>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="w-100">
+            <nav class="navbar navbar-expand-lg">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 ps-0 ps-md-5 pe-0 pe-md-0">
+                        <li class="nav-item navigation-links">
+                            <a class="nav-link "
+                               aria-current="page" href="https://goldeneagletrust.beckapps.co">Home</a>
+                        </li>
+                        <li class="nav-item navigation-links">
+                            <a class="nav-link "
+                               href="https://goldeneagletrust.beckapps.co/about_us">About Us</a>
+                        </li>
+                        <li class="nav-item navigation-links">
+                            <a class="nav-link "
+                               href="https://goldeneagletrust.beckapps.co/user/products">Product</a>
+                        </li>
+                        <li class="nav-item navigation-links">
+                            <a class="nav-link "
+                               href="https://goldeneagletrust.beckapps.co/blogs">Blog</a>
+                        </li>
+                        <li class="nav-item navigation-links">
+                            <a class="nav-link "
+                               href="https://goldeneagletrust.beckapps.co/contact">Contact Us</a>
+                        </li>
+                    </ul>
+                                            <div class="ms-2 nav-main-button">
+                            <a class="nav-button "
+                               href="https://goldeneagletrust.beckapps.co/login" role="button">Login</a>
+                            <span>|</span>
+                            <a class="btn nav-button "
+                               href="https://goldeneagletrust.beckapps.co/register" role="button">Register</a>
+                        </div>
+                                    </div>
+            </nav>
+        </div>
+    </div>
+    <div class="spacer"></div>
+</header>
+  <!-- Content Section Start -->
+    <div class="pages-content-section py-2">
+        <div id="content">
+            <div class="container h-100">
+                <div class="row h-100 text-left">
+                    <div class="col-12">
+                        <div class="theme-breadcrumb">
+    <nav aria-label="breadcrumb">
+        <ul class="breadcrumb mb-0">
+            <li class="breadcrumb-item active" aria-current="page">Home</li>
+            <li class="breadcrumb-item text-decoration-none"><a href="https://goldeneagletrust.beckapps.co/blogs" class="text-decoration-none">Blog</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0)">new blog</a></li>
+                    </ul>
+    </nav>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Content Section End -->
+    <!-- Banner Section Start -->
+    <div class="container-fluid p-0">
+        <div class="banner">
+            <div class="banner-slide"
+                 style="background-image: url(https://goldeneagletrust.beckapps.co/public/assets/img/blog-banner.svg);">
+                <div class="inner-section">
+                    <div class="container h-100">
+                        <div class="row h-100 align-items-center text-center">
+                            <div class="col-lg-12">
+                                <div class="about-banner-content">
+                                    <h1 class="banner-heading">Blog</h1>
+                                    <h2 class="banner-subheading">Read Latest Updates</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+      <!-- Banner Section End -->
+    <!-- Blog Section Start -->
+    <div class="blog-section-main py-5">
+        <div class="blog-section">
+            <div id="blog">
+                <div class="container h-100">
+                    <div class="row g-4 h-100">
+                        <div class="col-lg-8">
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <div class="px-4">
+                                        <p class="blog-detail-meta mb-2"><i class="bi bi-clock me-2"></i>06 Jul  2024
+                                            <span>. Trading</span>
+                                        </p>
+                                        <h3 class="blog-detail-heading">new blog</h3>
+                                        <div class="blog-detail-main">
+                                            <img class="blog-detail-image" src="https://goldeneagletrust.beckapps.co/public/storage/blogs/1720279749.jpg"
+                                                 alt="Blog Detail Image">
+                                            <div class="blog-detail-content text-left mb-3">
+                                                <p class="blog-detail-paragraph mt-3"><p>asdas dasd asd asd a</p><p>a</p><p>sd</p><p>as</p><p>d as</p><p>&nbsp;da</p><p>sd a d</p>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                          <div class="col-lg-4">
+                            <div class="row">
+                                <div class="shadow rounded-2 p-3">
+                                    <h3 class="blog-sidebar-heading">
+                                        Recent Post
+                                    </h3>
+                                                                        <div class="col-lg-12">
+                                        <div class="d-flex blog-sidebar-content mt-3">
+                                            <div class="blog-sidebar-image">
+                                                <a href="https://goldeneagletrust.beckapps.co/blog/new-blog">
+                                                <img class="w-100 h-100 blog-sidebar-image-inner"
+                                                     src="https://goldeneagletrust.beckapps.co/public/storage/blogs/1720279749.jpg" alt="Blog Image">
+                                                </a>
+                                            </div>
+                                            <div class="ms-2 mb-3">
+                                                <a href="https://goldeneagletrust.beckapps.co/blog/new-blog" style="text-decoration: none">
+                                                <h3 class="sidebar-heading">new blog</h3></a>
+                                                <span class="mb-2 sidebar-meta"><i class="bi bi-clock me-2"></i>06 Jul  2024</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+     <!-- Blog Section End -->
+ <div class="footer">
+    <div class="border-bottom-footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-9 col-md-9 ">
+                    <div class="row">
+                        <div class="col-md-4">
+
+                            <div>
+                                <h5 class="footer-heading">
+                                    Quick Links
+                                </h5>
+                                <ul class="footer-list">
+                                    <li>
+                                        <a href="https://goldeneagletrust.beckapps.co">Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://goldeneagletrust.beckapps.co/about_us">About Us</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://goldeneagletrust.beckapps.co/user/products">Product</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://goldeneagletrust.beckapps.co/blogs">Blog</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="https://goldeneagletrust.beckapps.co/contact">Contact Us</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                            <div class="col-md-4">
+                            <div>
+                                <h5 class="footer-heading">
+                                    Get to Know Us
+                                </h5>
+                                <ul class="footer-list">
+                                    <li>
+                                        <a class="" href="https://goldeneagletrust.beckapps.co/register">How to Register</a>
+                                    </li>
+                                    <li>
+                                        <a class=""  href="https://goldeneagletrust.beckapps.co/faqs">FAQs</a>
+                                    </li>
+                                    <li>
+                                        <a class="" href="https://goldeneagletrust.beckapps.co/terms-and-conditions">Terms & Conditions</a>
+                                    </li>
+                                    <li>
+                                        <a class="" href="https://goldeneagletrust.beckapps.co/privacy-policy">Privacy Policy</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#">Sitemap</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div>
+                                <h5 class="footer-heading">
+                                    Connect Us
+                                </h5>
+                                <ul class="footer-list">
+                                    <li>
+                                        <a href="tel:+971-56-556-555" class="footer-text text-decoration-none me-3"><p class="mb-0 mt-3"><i class="bi bi-telephone me-2"></i>+971 56 556 555</p></a>
+                                    </li>
+                                    <li>
+                                        <a href="mailto:info@get.ae" class="footer-text text-decoration-none me-3"><p class="mb-0 mt-3"><i class="bi bi-envelope me-2"></i>info@get.ae</p></a>
+                                    </li>
+                                    <li>
+                                        <a class="footer-text text-decoration-none me-3"><p class="mb-0 mt-3"><i class="bi bi-geo-alt-fill me-2"></i>Jumeirah, Dubai, UAE</p></a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 ">
+                    <h5 class="footer-heading">
+                        Connect With Us
+                    </h5>
+                    <div class="d-flex gap-3 my-3">
+                        <a href="#"><i class="fa-brands fa-facebook-f footer-icon"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube footer-icon"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter footer-icon"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in footer-icon"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram footer-icon"></i></a>
+                    </div>
+                    <h5 class="footer-heading">
+                        Shop On The Go
+                    </h5>
+                    <div class="d-flex gap-2 footer-image">
+                        <a href="javascript:void(0)">
+                            <img src="https://goldeneagletrust.beckapps.co/public/assets/img/google-play.svg" alt="">
+                        </a>
+                        <a href="javascript:void(0)">
+                            <img src="https://goldeneagletrust.beckapps.co/public/assets/img/apple-store.svg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container py-3">
+        <div class="row">
+            <div class="col-md-6">
+                <p class="mb-0 footer-bottom-text">© 2024 Golden Eagle Trust. All Rights Reserved. Web Design | Alwafaa Group, Dubai</p>
+            </div>
+            <div class="col-md-6 text-start text-md-end">
+                <img src="https://goldeneagletrust.beckapps.co/public/assets/img/support.svg" alt="">
+            </div>
+        </div>
+    </div>
+</div>
+  
+ <div class="modal fade" id="topUpBalanceModal" tabindex="-1" aria-labelledby="topUpBalanceModal" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="topUpBalanceModal">TopUp Balance</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="topUpBalanceForm">
+                    <div class="mb-3">
+                        <div class="text-center">
+                            <input type="radio" id="payByCash" name="payment_method" value="cash" checked>
+                            <label for="payByCash">Pay by Cash</label>
+                            <input type="radio" id="payByCard" name="payment_method" value="card" class="ms-3">
+                            <label for="payByCard">Pay by Card</label>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="col-form-label">Enter Amount You Want To Add To Your Wallet:</label>
+                        <input type="number" class="form-control" name="amount_to_add_in_wallet" min="1" placeholder="Enter Amount">
+                    </div>
+                    <div id="stripe-container" style="display: none;">
+                        <div class="mb-3">
+                            <label class="col-form-label">Card Details:</label>
+                            <div id="card-element" class="StripeElement"></div>
+                            <div id="card-errors" role="alert"></div>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <button type="button" class="btn product-button ms-auto m-0" id="topUpBalanceConfirm">Submit</button>
+                    </div>
+            </form>
+            </div>
+        </div>
+    </div>
+</div> 
+ <!-- Script -->
+<script src="https://goldeneagletrust.beckapps.co/public/assets/js/apexcharts.js"></script>
+<script src="https://goldeneagletrust.beckapps.co/public/assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://goldeneagletrust.beckapps.co/public/assets/js/owl.carousel.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+<script>
+    toastr.options = {
+        "closeButton": true,
+        "debug": false,
+        "newestOnTop": true,
+        "progressBar": true,
+        "positionClass": "toast-top-right",
+        "preventDuplicates": false,
+        "onclick": null,
+        "showDuration": "300",
+        "hideDuration": "1000",
+        "timeOut": "5000",
+        "extendedTimeOut": "1000",
+        "showEasing": "swing",
+        "hideEasing": "linear",
+        "showMethod": "fadeIn",
+        "hideMethod": "fadeOut"
+    }
+
+    </script>
+  
+<script>
+    // Create a Stripe client.
+    var stripe = Stripe("");
+    
+    // Create an instance of Elements.
+    var elements = stripe.elements();
+    
+    // Custom styling can be passed to options when creating an Element.
+    var style = {
+        base: {
+            color: '#32325d',
+            fontFamily: '"Helvetica Neue", Helvetica, sans-serif',
+            fontSmoothing: 'antialiased',
+            fontSize: '16px',
+            '::placeholder': {
+                color: '#aab7c4'
+            }
+        },
+        invalid: {
+            color: '#fa755a',
+            iconColor: '#fa755a'
+        }
+    };
+    
+    // Create an instance of the card Element.
+    var card = elements.create('card', {style: style});
+    
+    // Add an instance of the card Element into the `card-element` <div>.
+    card.mount('#card-element');
+    
+    // Handle real-time validation errors from the card Element.
+    card.on('change', function(event) {
+        var displayError = document.getElementById('card-errors');
+        if (event.error) {
+            displayError.textContent = event.error.message;
+        } else {
+            displayError.textContent = '';
+        }
+    });
+    </script>
+    
+    <script>
+        // Show/hide Stripe container based on payment method selection.
+        $('input[name="payment_method"]').on('change', function() {
+            if ($(this).val() === 'card') {
+                $('#stripe-container').show('slow');
+            } else {
+                $('#stripe-container').hide('slow');
+            }
+        });
+        $('#topUpBalanceConfirm').on('click', function() {
+            var investmentAmount = $('input[name="amount_to_add_in_wallet"]').val();
+            var paymentMethod = $('input[name="payment_method"]:checked').val();
+            console.log(paymentMethod);
+            if (paymentMethod == 'card') {
+                stripe.createToken(card).then(function(result) {
+                    if (result.error) {
+                        // Inform the user if there was an error.
+                        var errorElement = document.getElementById('card-errors');
+                        errorElement.textContent = result.error.message;
+                    } else {
+                        // Send the token to your server.
+                        stripeTokenHandler1(result.token, investmentAmount , paymentMethod);
+                    }
+                });
+            }else {
+                stripeTokenHandler1(null, investmentAmount, paymentMethod);
+            }
+        });
+    
+        // Submit the form with the token ID.
+        function stripeTokenHandler1(token, investmentAmount , paymentMethod) {
+            $.ajax({
+                url: 'https://goldeneagletrust.beckapps.co/user/top-up-balance',
+                type: 'POST',
+                data: {
+                    stripeToken: token ? token.id : null,
+                    investment_amount: investmentAmount,
+                    payment_method: paymentMethod,
+                    _token: 'MkMLY430NkPCHGLJ4JOb5VkON1xujyO4FzwpPtMn',
+                },
+                beforeSend: function() {
+                    $("#topUpBalanceConfirm").prop('disabled', true);
+                    $("#topUpBalanceConfirm").html('<i class="fa fa-spinner fa-spin me-1"></i> Processing');
+                },
+                success: function(response) {
+                    $("#topUpBalanceConfirm").prop('disabled', false);
+                    $("#topUpBalanceConfirm").html('Submit');
+                    if(response.success === true){
+                        $('#topUpBalanceModal').modal('hide');
+                        // $('#successModal').modal('show');
+                        toastr.success(response.message);
+                        setTimeout(() => {
+                                window.location.href = "https://goldeneagletrust.beckapps.co/user/account-statement";
+                            }, 1000);
+                    } else {
+                        toastr.error('Payment failed: ' + response.message);
+                    }
+                },
+                error: function(xhr, status, error) {
+                    $("#topUpBalanceConfirm").prop('disabled', false);
+                    $("#topUpBalanceConfirm").html('Submit');
+                    // Handle any errors here
+                    toastr.error('Error: ' + error);
+                }
+            });
+        }
+    </script>
+ <script>
+     document.addEventListener("DOMContentLoaded", function () {
+         window.addEventListener("scroll", function () {
+             var header = document.querySelector(".main-header");
+             var spacer = document.querySelector(".spacer");
+
+             if (window.scrollY > spacer.offsetTop) {
+                 header.classList.add("sticky");
+             } else {
+                 header.classList.remove("sticky");
+             }
+         });
+     });
+
+     $('.custom-dropdown .btn').on('click', function () {
+         $('.custom-dropdown-list').toggle();
+     });
+
+     $(document).on('click', function (event) {
+         if (!$(event.target).closest('.custom-dropdown').length) {
+             $('.custom-dropdown-list').hide();
+         }
+     });
+ </script>
+
+</body>
+
+</html>

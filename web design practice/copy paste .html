@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+[5:43 pm, 30/09/2024] Main  Shayan: <div class="slider-container">
+        <div class="slider">
+            <div class="slide active" style="background-image: url('/images/gold3.jpg');"></div>
+            <div class="slide" style="background-image: url('/images/Gold.png');"></div>
+            <div class="slide" style="background-image: url('/images/Gold1.jpg');"></div>
+            <div class="slide" style="background-image: url('/images/gold2.jpg');"></div>
+        </div>
+        <button class="prev" onclick="prevSlide()">&#10094;</button>
+        <button class="next" onclick="nextSlide()">&#10095;</button>
+    </div>
+.slider-container {
+    width: 800px;
+    height: 400px;
+    margin: 50px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1s;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.prev,.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    border-radius: 50%;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10…
+     <script>const slides = document.querySelectorAll('.slide');
+  let currentSlide = 0;
+  
+  function showSlide(index) {
+      slides.forEach((slide, i) => {
+          slide.classList.remove('active');
+          if (i === index) {
+              slide.classList.add('active');
+          }
+      });
+  }
+  
+  function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+  }
+  
+  function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+  }
+  
+  document.addEventListener('DOMContentLoaded', () => {
+      showSlide(currentSlide);
+  });
+  </script>
+
+<html/>
